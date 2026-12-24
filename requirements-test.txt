@@ -1,7 +1,7 @@
 -e .[docs]
 coverage
 coveralls>=2.0
-mock>=1.0.1
+mock>=5.2.0
 tox>=1.7.0
 python-memcached
 django-app-helper
