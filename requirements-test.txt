@@ -2,7 +2,7 @@
 coverage
 coveralls>=2.0
 mock>=1.0.1
-tox>=1.7.0
+tox>=4.71.1
 python-memcached
 django-app-helper
 sphinx
